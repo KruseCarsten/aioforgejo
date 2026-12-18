@@ -1,8 +1,8 @@
 """Tests for the ForgejoClient."""
 import aiohttp
+import pytest
 from aiohttp import web
 from aiohttp.test_utils import TestServer
-import pytest
 
 from aioforgejo import (
     ForgejoAuthError,
