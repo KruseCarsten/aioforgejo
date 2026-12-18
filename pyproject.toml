@@ -7,7 +7,12 @@ name = "aioforgejo"
 version = "0.1.0"
 description = "Asynchronous Python client for the Forgejo API"
 readme = "README.md"
+license = { text = "Apache-2.0" }
 requires-python = ">=3.12"
 dependencies = [
     "aiohttp>=3.9.0",
 ]
+
+[project.urls]
+Homepage = "https://github.com/KruseCarsten/aioforgejo/wiki"
+Repository = "https://github.com/KruseCarsten/aioforgejo.git"
