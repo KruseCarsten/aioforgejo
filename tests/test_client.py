@@ -1,7 +1,7 @@
 """Tests for the ForgejoClient."""
 import aiohttp
-from aioresponses import aioresponses
 import pytest
+from aioresponses import aioresponses
 
 from aioforgejo import ForgejoAuthError, ForgejoClient
 
