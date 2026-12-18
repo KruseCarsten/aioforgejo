@@ -16,3 +16,15 @@ dependencies = [
 [project.urls]
 Homepage = "https://github.com/KruseCarsten/aioforgejo/wiki"
 Repository = "https://github.com/KruseCarsten/aioforgejo.git"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+    "pytest-cov>=5.0.0",
+    "aioresponses>=0.7.6",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+
